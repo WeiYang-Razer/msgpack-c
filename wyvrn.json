@@ -1,0 +1,22 @@
+{
+  "name": "msgpack-c",
+  "version": "0.0.0.0",
+  "schemaVersion": 2,
+  "kind": "StaticLib",
+  "description": "TODO: one-line description of msgpack-c",
+  "dependencies": {},
+  "build": {
+    "system": "cmake",
+    "configs": [
+      "Debug",
+      "Release",
+      "RelWithDebInfo",
+      "MinSizeRel"
+    ],
+    "configure": [
+      "-DMSGPACK_BUILD_TESTS=OFF",
+      "-DMSGPACK_BUILD_EXAMPLES=OFF"
+    ],
+    "installDir": "install"
+  }
+}
